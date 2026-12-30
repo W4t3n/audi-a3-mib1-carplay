@@ -33,7 +33,8 @@ The code comments, the scripts, the on-screen messages and most of `docs/` are i
 | Stepping aside in reverse gear | ✅ In the car |
 | Wired mirroring of the iPhone screen (`espejo`) | ✅ In the car: 27 frames per second, 54 ms delay |
 | Carlinkit adapter route (`carplay`) | 🧪 In the car, with a simulated adapter only |
-| Wireless CarPlay and Android Auto | ⏳ Not done on the native route |
+| Wireless CarPlay | 🔎 Research only. [Help wanted](docs/WIRELESS.md) |
+| Android Auto | ⏳ Not done on the native route |
 
 Tested units: [docs/UNIDADES_PROBADAS.md](docs/UNIDADES_PROBADAS.md) (Spanish).
 

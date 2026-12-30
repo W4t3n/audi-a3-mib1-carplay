@@ -31,7 +31,8 @@ un iPhone con iOS 26.7.1. Es la única unidad en la que se ha probado.
 | Quitarse al meter marcha atrás | ✅ En el coche |
 | Espejo de la pantalla del iPhone por cable (`espejo`) | ✅ En el coche: 27 imágenes por segundo, 54 ms de retraso |
 | Ruta con adaptador Carlinkit (`carplay`) | 🧪 En el coche, solo con un adaptador simulado |
-| CarPlay inalámbrico y Android Auto | ⏳ Sin hacer por la ruta nativa |
+| CarPlay inalámbrico | 🔎 Solo en estudio. [Se busca ayuda](docs/WIRELESS.md) (en inglés) |
+| Android Auto | ⏳ Sin hacer por la ruta nativa |
 
 Unidades probadas: [docs/UNIDADES_PROBADAS.md](docs/UNIDADES_PROBADAS.md).
 
