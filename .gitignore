@@ -1,0 +1,28 @@
+build/
+out/
+.vs/
+*.user
+ckl_out/
+*.h264
+*.pcm
+*.sim
+captura*.bin
+# Nunca subir firmware, backups ni volcados de la MMI
+backup*/
+mib1_inventario_*/
+firmware/
+*.ifs
+tools/qnx65/build/
+qt_proto_prueba.h264
+
+# claves de la pareja con el iPhone: nunca al repositorio
+pareja/iphone.txt
+pareja/semilla
+
+# certificado MFi (certificado + clave): nunca al repositorio
+certs/
+*.p7b
+*.pk8
+identity.pk8
+build-pc/
+bin/

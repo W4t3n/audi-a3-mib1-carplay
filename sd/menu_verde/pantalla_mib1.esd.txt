@@ -1,0 +1,24 @@
+###########################################################################################
+#
+# Main -> M.I.B. -> mib1_carplay   (anadido por mib1-carplay - SOLO LECTURA)
+#
+###########################################################################################
+screen mib1_carplay =>M.I.B.<=
+
+keyValue
+    value   String sys 0x00000000 0
+    label   "mib1-carplay - herramientas de SOLO LECTURA (no modifican la MMI)"
+    poll    0
+
+script
+    value   sys 1 0x0100 "/net/mmx/fs/sda0/mib1/copiar_app.sh"
+    label   "Copiar sistema MMX a la SD (/mnt/app + /proc/boot) ~5-10 min"
+
+script
+    value   sys 1 0x0100 "/net/mmx/fs/sda0/mib1/inventario_rapido.sh"
+    label   "Inventario rapido ~1 min"
+
+keyValue
+    value   String sys 0x00000000 0
+    label   "___________________________________________________________________________"
+    poll    0
